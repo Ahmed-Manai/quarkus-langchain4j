@@ -130,7 +130,8 @@ public class AzureOpenAiRecorder {
                     .presencePenalty(chatModelConfig.presencePenalty())
                     .frequencyPenalty(chatModelConfig.frequencyPenalty())
                     .stop(chatModelConfig.stop().orElse(null))
-                    .responseFormat(chatModelConfig.responseFormat().orElse(null));
+                    .responseFormat(chatModelConfig.responseFormat().orElse(null))
+                    .strictJsonSchema(chatModelConfig.strictJsonSchema().orElse(null));
 
             azureAiConfig.proxyHost().ifPresent(host -> {
                 builder.proxy(new Proxy(
@@ -203,7 +204,8 @@ public class AzureOpenAiRecorder {
                     .presencePenalty(chatModelConfig.presencePenalty())
                     .frequencyPenalty(chatModelConfig.frequencyPenalty())
                     .stop(chatModelConfig.stop().orElse(null))
-                    .responseFormat(chatModelConfig.responseFormat().orElse(null));
+                    .responseFormat(chatModelConfig.responseFormat().orElse(null))
+                    .strictJsonSchema(chatModelConfig.strictJsonSchema().orElse(null));
 
             azureAiConfig.proxyHost().ifPresent(host -> {
                 builder.proxy(new Proxy(
